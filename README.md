@@ -55,6 +55,7 @@ ACTIGENCE 사이트의 프롬프트 카드 전부가 [prompts/](prompts/README.m
 | `seo-aeo-geo` | 운영 사이트 SEO·AEO·GEO 적용, PR 마감 | SEO 단어 | git 저장소, 빌드 가능한 사이트 | setup-seo-aeo-geo v1.14 (exact) | 1.0.0 |
 | `oneshot-prototyping` | PRD 하나로 빈 폴더에서 production 배포까지(게이트 4단 자율 반복) | 「프로토타이핑」 단어 + PRD 첨부(또는 폴더에 PRD 파일) | git·Node, 배포 CLI(예: vercel), gcloud 선택(구글 시트 프로비저닝), playwright 선택(실측 디자인 게이트), 이미지 도구 선택. 자율 배포 경고 참고 | setup-fullstack-prototype v2.2 (exact) | 2.2.0 |
 | `prd-vibecoding` | 아이템 설명에서 바이브코딩용 PRD.md 작성 | PRD 만들어줘·작성해줘, 바이브코딩 PRD·사양서, write a PRD | Node 선택(PRD 린터) | 없음 | 4.3.0 |
+| `hwp-reader` | 한글 문서(.hwp, .hwpx) 본문 텍스트 추출(읽기 전용) | .hwp·.hwpx 파일을 열어 봐야 할 때 | Python 3(표준 라이브러리만 사용) | 없음 | 1.0.0 |
 | `actigence-prompts` | 프롬프트 카드 전체를 명령으로 실행 | 자동 발동 없음 — `/actigence-prompts:<카드 id>` | 카드마다 다름(각 카드 본문 참고) | 사이트 카드 전체(자동 동기화) | 1.0.0 |
 
 `prd-vibecoding` 으로 PRD 를 만들고 `oneshot-prototyping` 으로 그 PRD 를 배포까지 끌고 가는 한 쌍입니다(PRD 의 `## Ralph Loop` 섹션이 둘 사이의 계약).
@@ -123,7 +124,7 @@ Node 22 이상이 필요하고 외부 패키지는 쓰지 않습니다. `scan.mj
 
 ## 서드파티 안내
 
-HWPX 스킬(`hwpx`)은 이 저장소에 포함되어 있지 않습니다. 제3자 저작물이며 라이선스가 확인되지 않았기 때문입니다. 한글(HWPX) 문서가 필요한 스킬은 이를 선택적 외부 스킬로만 언급하며, 필요하면 원 저장소 [Canine89/hwpxskill](https://github.com/Canine89/hwpxskill) 를 직접 확인하세요.
+`hwp-reader` 는 .hwp·.hwpx 를 읽기만 합니다. 새로 만들거나 편집하는 HWPX 스킬(`hwpx`)은 이 저장소에 포함되어 있지 않습니다. 제3자 저작물이며 라이선스가 확인되지 않았기 때문입니다. 한글(HWPX) 문서가 필요한 스킬은 이를 선택적 외부 스킬로만 언급하며, 필요하면 원 저장소 [Canine89/hwpxskill](https://github.com/Canine89/hwpxskill) 를 직접 확인하세요.
 
 ## 라이선스
 
